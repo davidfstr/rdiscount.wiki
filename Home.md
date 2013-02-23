@@ -1,4 +1,12 @@
 Welcome to the rdiscount wiki!
 
+* Installation - see the [README]
+* Usage - see the [README]
+* Bug Reporting
+    * Filing Bugs
+        * Create an issue [here](https://github.com/rtomayko/rdiscount/issues).
+        * Include version numbers for RDiscount, Ruby, and your operating system.
+    * [[Support Matrix]]
+        * Bugs outside this matrix will be closed as Unsupported.
 
-Shouldn't the readme be in markdown?
+[README]: https://github.com/rtomayko/rdiscount#readme
