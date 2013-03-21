@@ -3,7 +3,7 @@ Bug reports that fall outside this support matrix might not be considered.
 Compatibility notes below refer to the latest **RDiscount 2.0.7.x**.
 
 * **Ruby**
-    * **1.9.x** - latest major
+    * **1.9.x** - latest major & previous major
         * 2.0.0
             * Untested
         * 1.9.3
