@@ -29,4 +29,4 @@ Compatibility notes below refer to the latest **RDiscount 2.0.7.x**.
             * Broken on 1.9.3p392 (RubyInstaller, DevKit-tdm-32-4.5.2)
     * **Linux (Debian)** - latest stable
         * Debian 6.0
-            * Untested
+            * **Untested**
