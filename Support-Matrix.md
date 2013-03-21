@@ -10,7 +10,7 @@ Compatibility notes below refer to the latest **RDiscount 2.0.7.x**.
             * OK on 1.9.3p362
             * Broken on 1.9.3p194
         * 1.9.2 (UNSUPPORTED)
-            * Broken on 1.9.2p320. (#48)
+            * Broken on 1.9.2p320. ([#48](https://github.com/rtomayko/rdiscount/issues/48))
 * **Platform**
     * **OS X** - latest major & previous major
         * OS X 10.8 Mountain Lion
