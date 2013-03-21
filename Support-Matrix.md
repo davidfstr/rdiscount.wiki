@@ -5,7 +5,7 @@ Compatibility notes below refer to the latest **RDiscount 2.0.7.x**.
 * **Ruby**
     * **1.9.x** - latest major & previous major
         * 2.0.0
-            * Untested
+            * **Untested**
         * 1.9.3
             * OK on 1.9.3p362
             * Broken on 1.9.3p194
@@ -14,12 +14,12 @@ Compatibility notes below refer to the latest **RDiscount 2.0.7.x**.
 * **Platform**
     * **OS X** - latest major & previous major
         * OS X 10.8 Mountain Lion
-            * Untested
+            * **Untested**
         * OS X 10.7 Lion
             * OK (on 1.9.3p194)
     * **Windows** - latest major & previous major
         * Windows 8
-            * Untested
+            * **Untested**
         * Windows 7
             * **Broken on 1.9.3p392** ([#83](https://github.com/rtomayko/rdiscount/issues/83))
         * Windows Vista (UNSUPPORTED)
