@@ -23,6 +23,7 @@ Compatibility notes below refer to the latest **RDiscount 2.0.7.x**.
         * Windows Vista (UNSUPPORTED)
             * Untested
         * Windows XP (UNSUPPORTED)
+            * *Use `gem install --version=1.6.8 rdiscount` to install the last RDiscount for XP.*
             * Broken on 1.9.3p392 (RubyInstaller, DevKit-tdm-32-4.5.2)
     * **Linux (Debian)** - latest stable
         * Debian 6.0
