@@ -16,7 +16,7 @@ Compatibility notes below refer to the latest **RDiscount 2.0.7.x**.
         * OS X 10.8 Mountain Lion
             * Untested
         * OS X 10.7 Lion
-            * OK
+            * OK (on 1.9.3p194)
     * **Windows** - latest major & previous major
         * Windows 8
             * Untested
