@@ -5,10 +5,10 @@ Compatibility notes below refer to the latest **RDiscount 2.0.7.x**.
 * **Ruby**
     * **1.9.x** - latest major
         * 1.9.3
-            * OK on latest 1.9.3p362
+            * OK on 1.9.3p362
             * Broken on 1.9.3p194
         * 1.9.2 (UNSUPPORTED)
-            * Broken on latest 1.9.2p320. (#48)
+            * Broken on 1.9.2p320. (#48)
 * **Platform**
     * **OS X** - latest major & previous major
         * OS X 10.8 Mountain Lion
@@ -20,6 +20,10 @@ Compatibility notes below refer to the latest **RDiscount 2.0.7.x**.
             * Untested
         * Windows 7
             * Untested
+        * Windows Vista (UNSUPPORTED)
+            * Untested
+        * Windows XP (UNSUPPORTED)
+            * Broken on 1.9.3p392 (RubyInstaller, DevKit-tdm-32-4.5.2)
     * **Linux (Debian)** - latest stable
         * Debian 6.0
             * Untested
