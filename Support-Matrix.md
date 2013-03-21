@@ -4,6 +4,8 @@ Compatibility notes below refer to the latest **RDiscount 2.0.7.x**.
 
 * **Ruby**
     * **1.9.x** - latest major
+        * 2.0.0
+            * Untested
         * 1.9.3
             * OK on 1.9.3p362
             * Broken on 1.9.3p194
