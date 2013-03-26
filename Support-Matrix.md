@@ -22,7 +22,8 @@ Compatibility notes below refer to the latest **RDiscount 2.0.7.x**.
         * Windows 8
             * **Untested**
         * Windows 7
-            * **Broken on 1.9.3p392** ([#83](https://github.com/rtomayko/rdiscount/issues/83))
+            * OK (on HEAD)
+            * ~~**Broken on 1.9.3p392** ([#83](https://github.com/rtomayko/rdiscount/issues/83))~~
         * Windows Vista (UNSUPPORTED)
             * Untested
         * Windows XP (UNSUPPORTED)
