@@ -29,6 +29,6 @@ Compatibility notes below refer to the latest **RDiscount 2.0.7.x**.
         * Windows XP (UNSUPPORTED)
             * *Use `gem install --version=1.6.8 rdiscount` to install the last RDiscount for XP.*
             * Broken on 1.9.3p392 (RubyInstaller, DevKit-tdm-32-4.5.2)
-    * **Linux (Ubuntu or Debian)** - latest stable
+    * **Linux (Ubuntu or Debian)** - latest major & previous major
         * Ubuntu 12
             * OK
