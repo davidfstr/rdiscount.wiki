@@ -15,7 +15,7 @@ Compatibility notes below refer to the latest **RDiscount 2.0.7.x**.
 * **Platform**
     * **OS X** - latest major & previous major
         * OS X 10.8 Mountain Lion
-            * **Untested**
+            * OK
         * OS X 10.7 Lion
             * OK
     * **Windows** - latest major & previous major
