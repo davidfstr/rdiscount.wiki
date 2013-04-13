@@ -20,7 +20,7 @@ Compatibility notes below refer to the latest **RDiscount 2.0.7.x**.
             * OK
     * **Windows** - latest major & previous major
         * Windows 8
-            * **Untested**
+            * OK
         * Windows 7
             * OK
         * Windows Vista (UNSUPPORTED)
