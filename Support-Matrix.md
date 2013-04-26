@@ -9,6 +9,7 @@ Compatibility notes below refer to the latest **RDiscount 2.0.7.x**.
     * **1.9.x**
         * 1.9.3
             * OK on 1.9.3p362
+            * Broken on 1.9.3p286
             * Broken on 1.9.3p194
         * 1.9.2 (UNSUPPORTED)
             * Broken on 1.9.2p320. ([#48](https://github.com/rtomayko/rdiscount/issues/48))
