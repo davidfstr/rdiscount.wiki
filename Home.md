@@ -8,5 +8,7 @@ Welcome to the rdiscount wiki!
         * Include version numbers for RDiscount, Ruby, and your operating system.
     * [[Support Matrix]]
         * Bugs outside this matrix will be closed as Unsupported.
+* Miscellaneous
+    * [[Unsupported Discount Extensions]]
 
 [README]: https://github.com/rtomayko/rdiscount#readme
