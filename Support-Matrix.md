@@ -4,10 +4,10 @@ Compatibility notes below refer to the latest **RDiscount 2.0.7.x**.
 
 * **Ruby** - latest major & previous major
     * **2.0.x**
-        * 2.0.0
+        * 2.0.0 - *verified by Travis-CI*
             * OK
     * **1.9.x**
-        * 1.9.3
+        * 1.9.3 - *verified by Travis-CI*
             * OK on 1.9.3p362
             * Broken on 1.9.3p286
             * Broken on 1.9.3p194
