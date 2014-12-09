@@ -20,11 +20,17 @@ Compatibility notes below refer to the latest **RDiscount 2.0.7.x**.
             * Broken on 1.9.2p320. ([#48](https://github.com/rtomayko/rdiscount/issues/48))
 * **Platform**
     * **OS X** - latest major & previous major
+        * OS X 10.10 Yosemite
+            * Untested
+        * OS X 10.9 Mavericks
+            * OK
         * OS X 10.8 Mountain Lion
             * OK
         * OS X 10.7 Lion
             * OK
     * **Windows** - latest major & previous major
+        * Windows 8.1
+            * Untested
         * Windows 8
             * OK
         * Windows 7
@@ -34,5 +40,7 @@ Compatibility notes below refer to the latest **RDiscount 2.0.7.x**.
         * Windows XP (UNSUPPORTED)
             * Untested
     * **Linux (Ubuntu or Debian)** - latest major & previous major
-        * Ubuntu 12
+        * Ubuntu 14.04 LTS
+            * Untested
+        * Ubuntu 12.04 LTS
             * OK
