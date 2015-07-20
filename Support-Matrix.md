@@ -3,16 +3,19 @@ Bug reports that fall outside this support matrix might not be considered.
 Compatibility notes below refer to the latest **RDiscount 2.0.7.x**.
 
 * **Ruby** - latest major & previous major
+    * **2.2.x**
+        * 2.2.2 - *verified by Appveyor on 64-bit Windows*
+            * OK
     * **2.1.x**
         * 2.1.5 - *verified manually on Windows 7 with 32-bit Ruby via RubyInstaller*
             * OK
-        * 2.1.0 - *verified by Travis-CI*
+        * 2.1.0 - *verified by Travis-CI on Linux*
             * OK
     * **2.0.x**
-        * 2.0.0 - *verified by Travis-CI*
+        * 2.0.0 - *verified by Travis-CI on Linux*
             * OK
     * **1.9.x**
-        * 1.9.3 - *verified by Travis-CI*
+        * 1.9.3 - *verified by Travis-CI on Linux*
             * OK on 1.9.3p362
             * Broken on 1.9.3p286
             * Broken on 1.9.3p194
