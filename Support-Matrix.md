@@ -3,6 +3,9 @@ Bug reports that fall outside this support matrix might not be considered.
 Compatibility notes below refer to the latest **RDiscount 2.0.7.x**.
 
 * **Ruby** - latest major & previous major
+    * **2.3.x**
+        * 2.3.0 - *verified by Appveyor on 64-bit Windows*
+            * OK
     * **2.2.x**
         * 2.2.2 - *verified by Appveyor on 64-bit Windows*
             * OK
