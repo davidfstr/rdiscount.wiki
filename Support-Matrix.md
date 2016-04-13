@@ -4,10 +4,12 @@ Compatibility notes below refer to the latest **RDiscount 2.0.7.x**.
 
 * **Ruby** - latest major & previous major
     * **2.3.x**
-        * 2.3.0 - *verified by Appveyor on 64-bit Windows*
+        * 2.3.0 - *verified by Travis-CI on Linux*
             * OK
     * **2.2.x**
         * 2.2.2 - *verified by Appveyor on 64-bit Windows*
+            * OK
+        * 2.2.0 - *verified by Travis-CI on Linux*
             * OK
     * **2.1.x**
         * 2.1.5 - *verified manually on Windows 7 with 32-bit Ruby via RubyInstaller*
