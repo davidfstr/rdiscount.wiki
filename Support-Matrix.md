@@ -10,8 +10,6 @@ Bug reports that fall outside this support matrix might not be considered.
         * 2.1.0 - *verified by Travis-CI on Linux*
     * **2.0.x**
         * 2.0.0 - *verified by Travis-CI on Linux*
-    * **1.9.x**
-        * 1.9.3 - *verified by Travis-CI on Linux*
 * **Platform**
     * **OS X** - latest major & previous major
         * OS X 10.11 El Capitan - OK for RDiscount 2.2.0, verified manually
